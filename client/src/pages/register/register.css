@@ -1,0 +1,83 @@
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    height: 100vh;
+    background: linear-gradient(to bottom right, #e0eafc, #cfdef3);
+  }
+  
+  .register-form {
+    background-color: rgb(255, 255, 255);
+    padding: 2rem 3rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px oklab(58.553999999999995% 0.00349 0.00102 / 0.1);
+    width: 100%;
+    max-width: 450px;
+  }
+  
+  .register-form h2 {
+    text-align: center;
+    color: #2f3542;
+    margin-bottom: 1.5rem;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+  }
+  
+  .form-group label {
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+    color: #154494;
+  }
+  
+  .form-group input[type="text"],
+  .form-group input[type="email"],
+  .form-group input[type="password"],
+  .form-group input[type="tel"] {
+    padding: 0.6rem;
+    border: 1px solid #2850f0;
+    border-radius: 12px;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.3s ease;
+  }
+  
+  .form-group input:focus {
+    border-color: #4b7bec;
+  }
+  
+  .checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: #1e50a5;
+  }
+  
+  .checkbox-group a {
+    color: #3742fa;
+    text-decoration: underline;
+  }
+  
+  button {
+    width: 100%;
+    padding: 0.9rem;
+    margin-top: 1.2rem;
+    background-color: #4b7bec;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #3867d6;
+  }
+ 

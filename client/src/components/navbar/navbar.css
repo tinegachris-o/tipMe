@@ -1,0 +1,91 @@
+/* ===== Base Navbar ===== */
+.navbar {
+  height: 30px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background-color: #16a34a;
+  color: white;
+  border-radius: 2px;
+  position: relative;
+}
+
+.logo {
+  height: 50px;
+  border-radius: 10px;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.tagline {
+  font-size: 1rem;
+  font-weight: 500;
+  flex: 1;
+  text-align: center;
+}
+
+/* ===== Nav Links ===== */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: opacity 0.2s;
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+}
+
+/* ===== Hamburger and Mobile Styles ===== */
+.nav-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+/* Media Query for Mobile */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    margin-right: 20px;
+  }
+
+  .tagline {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #15803d;
+    padding: 10px;
+    border-radius: 0 0 4px 4px;
+    width: 100%;
+    z-index: 99;
+  }
+
+  /* Show links when nav-toggle is checked */
+  .nav-toggle:checked + .hamburger + .nav-links {
+    display: flex;
+  }
+}

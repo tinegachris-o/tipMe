@@ -1,0 +1,15 @@
+
+
+.layout {
+  height: 100vh;
+  width: 100vw;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  flex: 1; /* This is key 🔥 */
+  display: flex;
+  flex-direction: column;
+}

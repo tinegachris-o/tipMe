@@ -1,0 +1,181 @@
+.tipPage {
+  max-width: 500px;
+  background-image: url("/14.jpg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: scroll; /* better for mobile */
+  background-color: rgb(209, 199, 199); /* fallback color */
+  color: white;
+  margin: auto;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.05);
+}
+
+.tip-title {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+.title {
+  display: flex;
+  flex-direction: column;
+  height: 300px;
+  background-color: rgb(93, 110, 92);
+  width: 100%;
+  border-radius: 10px;
+  align-items: center;
+}
+.currency-select-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 1rem;
+}
+
+.currency-dropdown {
+  width: 100%;
+  appearance: none;
+  padding: 0.6rem 2.5rem 0.6rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f7f7f7;
+  cursor: pointer;
+}
+
+.custom-arrow {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  pointer-events: none;
+  font-size: 1rem;
+  color: #555;
+}
+
+.tip-input {
+  padding: 0.8rem;
+  width: 200px;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.proceed-btn {
+  margin-top: 20px;
+  background-color: #5c975e;
+}
+.switch-mode-btn,
+.currency-options button,
+.go-back-btn {
+  margin: 0.5rem 0.3rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  width: 80px;
+  height: 80px;
+  background-color: #3b4b5c;
+}
+.tip-buttons button {
+  margin: 0.5rem 0.3rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+
+  background-color: #3b4b5c;
+}
+
+.tip-buttons button.selected {
+  background-color: #4caf50;
+  color: white;
+}
+
+.currency-options button.active {
+  background-color: #007bff;
+  color: white;
+}
+.currency-select {
+  margin-bottom: 1rem;
+}
+
+.currency-dropdown {
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  background-color: #f7f7f7;
+}
+.emoji {
+  font-size: 1.8rem;
+  margin-left: 5px;
+  transition: all 0.3s ease;
+}
+.image-slider {
+  width: 80%;
+}
+.slider-track {
+  display: flex;
+  animation: slide 6s infinite linear;
+}
+.slider-img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+}
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  33.33% {
+    transform: translateX(-100%);
+  }
+  66.66% {
+    transform: translateX(-200%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+.tipPage-bg {
+  width: 100%;
+  min-height: 100vh;
+  background: url("/13.jpg") no-repeat center center;
+  background-size: cover;
+}
+
+.right {
+  width: 600px;
+  height: 600px;
+  object-fit: fill;
+  position: absolute;
+  right: 30px;
+  top: 60px;
+}
+/* For small screens, make 5.jpg the background of tipPage */
+
+@media (max-width:1510px) {
+  .right{
+    position: absolute;
+    top: 120px;
+    width: 300px;
+    height: 300px;
+  }
+}
+@media (max-width: 1110px) {
+  .right {
+    position: absolute;
+    top: 720px;
+    width: 300px;
+    height: 300px;
+    opacity: 0.3; /* see-through */
+    pointer-events: none; /* lets clicks pass through */
+  }
+}
